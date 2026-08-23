@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+
+# Dado bruto do Kaggle e sua versão derivada em Parquet — mesma
+# restrição de licença, mesmo mudando de formato. Baixe via
+# kagglehub (script no notebook 01_exploracao.ipynb).
+data/raw/
+data/processed/marketing_mix.parquet
+.vscode/
